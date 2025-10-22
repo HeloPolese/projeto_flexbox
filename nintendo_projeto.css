@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: "Noto Sans", sans-serif;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+header {
+    height: auto;
+    display: flex;
+    border-bottom: 1px solid rgb(214, 213, 212);
+    align-items: center;
+
+}
+
+.logo {
+    max-width: 12%;
+}
+
+.box-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.link {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #484848;
+    font-size: 13px;
+    font-weight: bold;
+
+}
+
+.link:hover {
+    color: #e60012;
+}
+
+.box-button {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px 7px;
+    padding-right: 20px;
+    width: 63%;
+}
+
+.bt-pesquisar {
+    text-decoration: none;
+    color: #484848;
+    font-size: 13px;
+    background-color: #f1f0f0;
+    padding: 7px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-right: 9px;
+}
+
+.bt-pesquisar:hover {
+    color: #e60012;
+}
+
+.heartButton {
+    color: #484848;
+    padding: 4px 9px;
+    background-color: #f1f0f0;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+.heartButton:hover {
+    color: #e60012;
+}
+
+.bt-brazil {
+    width: 25px;
+    border-radius: 3px;
+    margin-top: 4px;
+}
+
+.bt-cadastro {
+    text-decoration: none;
+    color: #e60012;
+    font-weight: bold;
+    border: 1px solid #e60012;
+    border-radius: 18px;
+    padding: 5px;
+    font-size: 13px;
+    margin-right: 13px;
+}
+
+.icon-Modification {
+    color: #e60012;
+    width: 20px;
+}
+
+/*  MAIN--------------------------------------------------------------------------------------------------------------------------------*/
+main {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: center;
+}
+
+.main-banner {
+    max-width: 95vw;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.main-banner:hover {
+    cursor: pointer;
+}
+
+h2,
+h3 {
+    color: #484848;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.divisao {
+    margin-top: 60px;
+    align-self: stretch;
+    border: 1px solid rgb(214, 213, 212);
+}
+
+.box-cardGames {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+    margin-left: 6%;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: stretch;
+}
+
+.main-div,
+.main-div2,
+.main-div3 {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 80px;
+    margin-right: 0;
+}
+
+.title-loja,
+.main-div,
+.main-div2,
+.main-div3 {
+    align-self: flex-start;
+    margin-left: 10%;
+    margin-bottom: 20px;
+    color: #484848;
+}
+
+.destaque-title {
+    align-self: flex-start;
+    margin-left: 4%;
+    margin-bottom: 20px;
+    color: #484848;
+}
+
+.games-shop {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-gamesShop {
+    align-self: stretch;
+    margin-left: 6%;
+    display: inline-block;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(214, 213, 212);
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 250px;
+    min-width: 180px;
+    height: auto;
+
+}
+
+.descricao:hover {
+    color: #e60012;
+
+}
+
+.card:hover {
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    /* ocupa toda a largura do card */
+    height: auto;
+    /* mantém proporção */
+    object-fit: cover;
+    /* cobre o card sem distorcer */
+}
+
+.card img:hover {
+    transform: scale(1.1);
+}
+
+.card-content {
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tag-azul {
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    font-size: 13px;
+    border: 1px;
+    border-radius: 20px;
+    padding: 3px;
+}
+
+.t {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.tag-roxa {
+    text-decoration: none;
+    color: white;
+    background-color: #9531b9;
+    font-size: 13px;
+    border: 1px;
+    border-radius: 20px;
+    padding: 3px;
+}
+
+.btMais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #e60012;
+    padding: 20px 25px;
+    border-radius: 10px;
+    height: 5px;
+    font-weight: bold;
+    margin-left: 25px;
+    margin-top: 22px;
+    margin-bottom: 5px;
+}
+
+.btMais:hover {
+    transform: scale(1.05);
+    background-color: #b5000f;
+    cursor: pointer;
+}
+
+.lojaJogos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lojaImg {
+    max-width: 80%;
+    border: 1px;
+    border-radius: 13px;
+}
+
+.title-console {
+    margin-left: 5%;
+    margin-bottom: 40px;
+}
+
+.imgConsole {
+    max-width: 80%;
+    border: 1px;
+    border-radius: 13px;
+}
+
+.img-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*  FOOTER--------------------------------------------------------------------------------------------------------------------------------*/
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: #242424;
+    color: white;
+    height: 60px;
+    align-items: center;
+    font-size: 11px;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+.footer-brazil {
+    max-width: 25px;
+    border: 1px solid white;
+    border-radius: 3px;
+    margin-bottom: -6px;
+    margin-right: 10px;
+
+}
+
+.text-footer {
+
+    margin-left: 170px;
+    flex-wrap: wrap;
+}
+
+.BoxText-footer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.BoxText-footer:hover {
+    cursor: pointer;
+}
+
+.subText-footer:hover {
+    cursor: pointer;
+}
+
+.text_footer {
+    margin-left: 0;
+    margin-left: 30px;
+    margin-right: 20px;
+}
